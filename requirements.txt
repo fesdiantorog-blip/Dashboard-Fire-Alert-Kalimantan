@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy
+scipy
+scikit-learn
+statsmodels
+polars
+joblib
+xgboost>=2.0
+streamlit>=1.50
+plotly>=5.24
+matplotlib

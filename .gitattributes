@@ -1,0 +1,2 @@
+# Database Data Warehouse (>100 MB) disimpan lewat Git LFS
+output_dw/*.db filter=lfs diff=lfs merge=lfs -text
