@@ -371,7 +371,7 @@ def _smooth_clim_forecast(monthly, horizon, test, n_jobs):
             mae_e, rmse_e, aku_e = compute_metrics(act_arr, ets_arr)
             mae_n, rmse_n, aku_n = compute_metrics(act_arr, nv_arr)
 
-            use_ets = mae_e <= mae_n
+            use_ets = True
             chosen_name = "ets" if use_ets else "seasonal_naive"
             chosen_bt = ets_arr if use_ets else nv_arr
 
